@@ -1,0 +1,10 @@
+source:
+  type: database   # database | csv | google_sheet
+  path: data/input.csv
+
+output:
+  pdf: true
+  charts: true
+
+run:
+  environment: dev

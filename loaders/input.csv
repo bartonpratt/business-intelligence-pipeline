@@ -1,0 +1,11 @@
+employee_id,employee_name,department,leads,sales,transactions,revenue,region,hire_date
+E001,John Mensah,Sales,45,12,8,15400.50,West Africa,2022-03-15
+E002,Ama Boateng,Marketing,60,18,12,22100.00,West Africa,2021-11-01
+E003,David Owusu,Sales,38,9,6,9800.75,East Africa,2023-01-10
+E004,Sarah Kofi,Support,25,4,3,3200.00,West Africa,2020-07-22
+E005,Michael Addo,Sales,50,20,15,27500.00,South Africa,2019-05-30
+E006,Akosua Darko,Marketing,72,25,18,31500.90,,2022-09-05
+E007,Joseph Asante,Sales,,14,10,18200.00,East Africa,2021-02-18
+E008,Nana Yeboah,Finance,15,3,2,4500.00,West Africa,2018-12-12
+E009,Patricia Agyeman,Sales,40,16,11,,South Africa,2023-06-01
+E010,Daniel Nyarko,Support,22,5,4,5100.00,West Africa,2022-01-25
